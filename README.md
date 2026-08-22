@@ -2139,4 +2139,4 @@ if State.Unwalk then task.spawn(startUnwalk) end
 loadConfig()
 task.delay(1, function() pcall(saveConfig) end)
 
-print("[Rey Hub] Cargado - Letras con sombra chorreada aplicadas.").
+print("[Rey Hub] Cargado - Letras con sombra chorreada aplicadas.")
